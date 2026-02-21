@@ -39,3 +39,11 @@ def view_books():
 
     conn.close()
     return rows
+
+def delete_book(id):
+    conn = sqlite3.connect("library.db")
+    cursor = conn.cursor()
+
+    cursor.execute("DELETE FROM books WHERE id = ?", (id,))
+    conn.commit()
+    conn.close()
