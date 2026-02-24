@@ -9,6 +9,7 @@ venv/
 .env/
 
 # OS files
+*.db
 .DS_Store
 Thumbs.db
 
