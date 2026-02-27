@@ -1,2 +1,0 @@
-import databaseTables
-databaseTables.connect()
